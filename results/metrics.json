@@ -1,0 +1,84 @@
+{
+  "environment": "synthetic planar two-joint arm; not real hardware",
+  "success_tolerance": 0.06,
+  "quality_audit": {
+    "raw_rows": 12600,
+    "nonfinite_rows": 600,
+    "out_of_bounds_rows": 600,
+    "duplicate_rows": 600,
+    "retained_rows": 10800
+  },
+  "train_seed": 101,
+  "validation_seed": 404,
+  "test_seed": 606,
+  "candidates": [
+    {
+      "hidden": [
+        32,
+        32
+      ],
+      "alpha": 0.001,
+      "validation_action_mae": 0.024225954919838585,
+      "validation_rollout": {
+        "episodes": 200,
+        "success_rate": 0.805,
+        "mean_final_error": 0.05770754018550161,
+        "p95_final_error": 0.10893052876682187,
+        "failed_episodes": 39
+      }
+    },
+    {
+      "hidden": [
+        64,
+        64
+      ],
+      "alpha": 0.001,
+      "validation_action_mae": 0.01692950188166935,
+      "validation_rollout": {
+        "episodes": 200,
+        "success_rate": 0.95,
+        "mean_final_error": 0.05032978379115872,
+        "p95_final_error": 0.05998630313734313,
+        "failed_episodes": 10
+      }
+    },
+    {
+      "hidden": [
+        64,
+        64
+      ],
+      "alpha": 0.01,
+      "validation_action_mae": 0.0213393983496825,
+      "validation_rollout": {
+        "episodes": 200,
+        "success_rate": 0.93,
+        "mean_final_error": 0.050953054511286996,
+        "p95_final_error": 0.06409782372491833,
+        "failed_episodes": 14
+      }
+    }
+  ],
+  "selected_index": 1,
+  "test": {
+    "episodes": 300,
+    "success_rate": 0.95,
+    "mean_final_error": 0.050323129498492644,
+    "p95_final_error": 0.06014005820933656,
+    "failed_episodes": 15,
+    "action_mae": 0.01663799519043074
+  },
+  "expert_test": {
+    "episodes": 300,
+    "success_rate": 1.0,
+    "mean_final_error": 0.04557002744470374,
+    "p95_final_error": 0.057370022971272146,
+    "failed_episodes": 0
+  },
+  "zero_action_test": {
+    "episodes": 300,
+    "success_rate": 0.006666666666666667,
+    "mean_final_error": 0.5435672086364366,
+    "p95_final_error": 1.255489594569246,
+    "failed_episodes": 298
+  }
+}
